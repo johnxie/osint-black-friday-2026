@@ -182,6 +182,7 @@ Curated by [Dutch OSINT Guy](https://dutchosintguy.com/blog) ([@dutch_osintguy](
 | Deal | Offer | Code | Ends | Why it's useful for OSINT |
 | --- | --- | --- | --- | --- |
 | [The OSINT Newsletter](https://osintnewsletter.com/subscribe?coupon=2f98478a) | **50% off annual for the first year: £32.50 ← £65** (yearly only). Official coupon “Black Friday 2026” | Official coupon link (no separate typed code) | Redeem by **30 Nov 2026, 23:00 UTC** (1 Dec 00:00 CET) | Weekly OSINT tradecraft, tools and techniques |
+| [Taskade · yearly plans](https://www.taskade.com/pricing) | **30% off the first invoice on yearly plans** for new subscribers. Pro list is **$10/mo** billed yearly ($120/yr) before the code | `CYBER` | **31 Dec 2026, 23:59 Pacific** (1 Jan 2027 08:59 CET) | Case notes, client portals, and task tracking in one workspace for small investigation teams |
 
 ## Disclaimer
 
